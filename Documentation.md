@@ -1,4 +1,18 @@
 <div>
+  <p>Date: 4/12/2024</p>
+  <ul>
+    <li>
+      <p>Added functionality to Level Select, now you can select any minigame that appears on the select screen. It spawns a button with the corresponding minigame ⭐</p>
+    </li>
+    <li>
+      <p>Added Level Select Scene 🌠</p>
+    </li>
+  </ul>
+</div>
+
+##
+
+<div>
   <p>Date: 2/12/2024</p>
   <ul>
     <li>
