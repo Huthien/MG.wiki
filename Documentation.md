@@ -1,3 +1,20 @@
+##
+
+<div>
+  <p>Date: 10/12/2024</p>
+  <ul>
+    <li>
+      <p>Added Boxed! minigame! 💻 Im working on it, it´s just a template for now</p>
+    </li>
+    <li>
+      <p>Added some sprites and tilesets for future additions to the minigames 👾</p>
+    </li>
+    <p>Im working on fixing the player movement and animations, so i can apply new mechanics in the game!</p>
+  </ul>
+</div>
+
+##
+
 <div>
   <p>Date: 4/12/2024</p>
   <ul>
